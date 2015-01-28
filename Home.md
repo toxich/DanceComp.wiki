@@ -44,3 +44,11 @@ BUILD SUCCESSFUL
 Total time: 24.257 secs
 ```
 Note "Hallo Team!!!" line. It's the reason. It is produced by the program. Yeah...
+
+# Recommended workflow
+1. Create ticket in issue tracker for your task
+1. Create separate branch with the ticket number in name and do the work in this branch
+1. Prefix commits with ticket id, for example:
+   ```
+   git commit -m "#1: buildable project draft"
+   ```
